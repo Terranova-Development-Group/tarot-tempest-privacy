@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
-<title>Privacy Policy and Scientific Research Data Notice | Tarot Tempest Mobile</title>
+<title>Tarot Tempest Privacy Policy | Terranova Development Group</title>
+<meta name="application-name" content="Tarot Tempest">
+<meta name="description" content="Read the Tarot Tempest Mobile privacy policy for Android and iOS. Find information about data use, sharing, retention, deletion requests and privacy contacts.">
+<link rel="canonical" href="https://terranova-development-group.github.io/tarot-tempest-privacy/">
 <style>
 :root{color-scheme:light;--ink:#182536;--brand:#142133;--gold:#ffd591;--line:#d7dce1;--link:#195872}
 *{box-sizing:border-box}
@@ -16,25 +19,45 @@ header div{padding:2.8rem 0 2.3rem}
 header strong{color:var(--gold);font-size:.88rem;letter-spacing:.13em}
 h1,h2{font-family:Georgia,serif;line-height:1.15;font-weight:500}
 h1{font-size:clamp(2.15rem,5.4vw,3.8rem);max-width:26ch;margin:.36em 0}
-header p{color:#d4deeb;margin:0}
-main{display:grid;grid-template-columns:minmax(12rem,26%) minmax(0,1fr);gap:6%;align-items:start}
-article,nav{padding:2.4rem 0}
-nav{position:sticky;top:0;max-height:100vh;overflow:auto;font-size:.9rem}
-nav h2{font:700 1rem system-ui;margin:0}
-nav ol{padding-inline-start:1.6rem}
-nav li{padding-left:.3rem;margin-bottom:.7rem;line-height:1.4}
-nav a{text-decoration:none}
+header p{color:#d4deeb;margin:0;text-wrap:balance}
+main{display:grid;grid-template-columns:minmax(12rem,26%) minmax(0,1fr);column-gap:6%;align-items:start}
+.details,article{grid-column:2}
+article{padding-bottom:2.4rem}
+nav{grid-column:1;grid-row:1/3;position:sticky;top:0;max-height:100vh;overflow:auto;padding:2.4rem 0;font-size:.95rem}
+.shortcuts{display:grid;gap:.4rem}
+.shortcuts a{display:flex;align-items:center;min-height:44px;padding:.4rem .75rem;border-radius:.4rem;background:#edf3f5;font-weight:600;text-decoration:none}
+.shortcuts a:hover,.shortcuts a:focus-visible{background:#dce9ed}
+summary{padding:.7rem 0;font-weight:600;color:var(--link);cursor:pointer}
+nav ol{padding-inline-start:1.7rem;margin:0}
+nav li{padding-left:.25rem;line-height:1.4}
+nav li a{display:flex;align-items:center;min-height:44px;padding:.4rem 0}
 a{color:var(--link);text-underline-offset:.18em}
 a:hover{text-decoration:underline}
-a:focus-visible{outline:3px solid #b46910;outline-offset:3px}
-.details{font-size:.95rem}
+:focus-visible{outline:3px solid #b46910;outline-offset:2px}
+.shortcuts a:focus-visible,summary:focus-visible{outline-offset:-3px}
+.details{font-size:.95rem;padding-top:2.4rem}
 .details p{margin:0 0 .36rem}
 h2{font-size:clamp(1.65rem,3vw,2.2rem);margin:0 0 1rem}
 h3{font-size:1.13rem;line-height:1.4;margin:1.6rem 0 .5rem}
 p,ul,ol{margin:.65rem 0}
 section{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.6rem}
+section:target{border-color:var(--link)}
 footer{border-top:1px solid var(--line);padding:1.2rem 0 2.5rem}
-@media(max-width:760px){main{display:flex;flex-direction:column}nav{position:static;max-height:none;padding-bottom:0}article{padding-top:1.4rem;display:contents}.details{order:-1;margin:1.6rem 0 0}section,nav,.details{width:100%}header div{padding:1.7rem 0}}
+@media(max-width:760px){
+main{display:block}
+header div{padding:1.25rem 0}
+h1{font-size:clamp(1.75rem,7vw,2.35rem)}
+.details{padding-top:1.2rem}
+nav{position:static;max-height:none;overflow:visible;padding:.9rem 0 0}
+.shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shortcuts a{padding:.35rem;justify-content:center;text-align:center}
+article section:first-child{margin-top:.35rem;padding-top:1rem}
+}
+@media(max-height:480px){
+header div{padding:1rem 0}
+h1{font-size:1.75rem;max-width:none}
+.details,nav{padding-top:1rem}
+}
 @media print{nav,footer{display:none}main{display:block}header,header p,header strong{color:#000;background:#fff}h2,h3{break-after:avoid}body{font-size:11pt}header div{padding:0}h1{font-size:26pt}}
 </style>
 </head>
@@ -43,7 +66,26 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0 2.5rem}
 <h1>Privacy Policy and Scientific Research Data Notice</h1>
 <p>Terranova Development Group | Chimera Group LTD</p></div></header>
 <main>
-<nav aria-label="Privacy policy sections"><h2>Contents</h2>
+<div class="details">
+<p>Document Version: 1.1</p>
+<p>Effective Date: 12/27/2026</p>
+<p>Application: Tarot Tempest Mobile</p>
+<p>Supported Platforms: Apple iOS and Google Android</p>
+<p>Development Organization: Terranova Development Group, Illinois, United States</p>
+<p>Corporate Intellectual Property and Asset Holder: Chimera Group LTD</p>
+<p>Privacy Contact: <a href="mailto:chimera-ltd@outlook.com">chimera-ltd@outlook.com</a></p>
+</div>
+<nav aria-label="Privacy policy sections">
+<div class="shortcuts">
+<a href="#section-3">Data use</a>
+<a href="#section-4">Sharing</a>
+<a href="#section-10">Security</a>
+<a href="#section-11">Retention</a>
+<a href="#section-12">Your rights</a>
+<a href="#section-16">Contact</a>
+</div>
+<details>
+<summary>All 16 sections</summary>
 <ol>
 <li><a href="#section-1">Introduction and Corporate Responsibilities</a></li>
 <li><a href="#section-2">Scope of This Privacy Policy</a></li>
@@ -62,17 +104,9 @@ footer{border-top:1px solid var(--line);padding:1.2rem 0 2.5rem}
 <li><a href="#section-15">Changes to This Privacy Policy</a></li>
 <li><a href="#section-16">Contact Information</a></li>
 </ol>
+</details>
 </nav>
 <article>
-<div class="details">
-<p>Document Version: 1.1</p>
-<p>Effective Date: 12/27/2026</p>
-<p>Application: Tarot Tempest Mobile</p>
-<p>Supported Platforms: Apple iOS and Google Android</p>
-<p>Development Organization: Terranova Development Group, Illinois, United States</p>
-<p>Corporate Intellectual Property and Asset Holder: Chimera Group LTD</p>
-<p>Privacy Contact: <a href="mailto:chimera-ltd@outlook.com">chimera-ltd@outlook.com</a></p>
-</div>
 <section id="section-1"><h2>Section 1. Introduction and Corporate Responsibilities</h2>
 <p>Terranova Development Group and Chimera Group LTD (collectively, the &quot;Companies&quot;) are committed to protecting user privacy, maintaining transparency in scientific research, and responsibly managing information generated through Tarot Tempest Mobile.</p>
 <p>Tarot Tempest Mobile is an interactive entertainment application incorporating game simulation, scientific computing functionality, and optional quantum simulation research.</p>
